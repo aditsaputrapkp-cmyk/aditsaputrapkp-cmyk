@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-labelledby="title description">
+  <title id="title">RoKost · Portofolio 3D</title>
+  <desc id="description">Ilustrasi animasi kamar 3D dengan meja, monitor, dan lampu.</desc>
+  <style>
+    .cursor { animation: blink 1.6s steps(1, end) 3; }
+    .signal { animation: signal 3.8s ease-in-out 1; }
+    .spark { animation: spark 2.1s ease-in-out 2; }
+    .spark-late { animation-delay: 0.6s; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes signal { 0% { stroke-dashoffset: 34; opacity: 0.3; } 65%, 100% { stroke-dashoffset: 0; opacity: 1; } }
+    @keyframes spark { 50% { opacity: 0.22; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .signal, .spark { animation: none; }
+    }
+  </style>
+  <rect x="1" y="1" width="898" height="234" rx="12" fill="#f8fbfa" stroke="#bed0ca"/>
+  <rect x="2" y="12" width="3" height="212" rx="2" fill="#14643d"/>
+  <rect x="6" y="2" width="892" height="29" rx="8" fill="#e9f1ee"/>
+  <path d="M6 31H898" stroke="#bed0ca"/>
+  <circle cx="23" cy="16" r="4.6" fill="#f36b68"/>
+  <circle cx="39" cy="16" r="4.6" fill="#e6b94f"/>
+  <circle cx="55" cy="16" r="4.6" fill="#55c877"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <text x="73" y="20" fill="#4b635c" font-size="12">~/rokost — pratinjau</text>
+    <text x="27" y="93" fill="#142720" font-size="44" font-weight="800">RoKost</text>
+    <text x="29" y="125" fill="#364e48" font-size="18" font-weight="600">Portofolio interaktif 3D</text>
+    <text x="29" y="153" fill="#4b635c" font-size="14">Putar dan jelajahi kamarnya.</text>
+    <rect x="28" y="175" width="185" height="32" rx="7" fill="#dcefe3" stroke="#bed0ca"/>
+    <circle cx="43" cy="191" r="3.5" fill="#14643d"/>
+    <text x="54" y="195" fill="#14643d" font-size="13" font-weight="700">Jelajahi RoKost ↗</text>
+  </g>
+
+  <rect x="425" y="44" width="450" height="176" rx="9" fill="#eaf3f0" stroke="#bed0ca"/>
+  <path d="M446 184H854 M446 194H854 M446 204H854" stroke="#c9ded6"/>
+  <g stroke-linejoin="round" stroke-width="1.5">
+    <path d="M500 160L648 219L805 158L650 107Z" fill="#b3d0c5" opacity="0.58"/>
+    <path d="M501 149L650 204L798 149L650 96Z" fill="#dfece7" stroke="#bed0ca"/>
+    <path d="M501 149L650 204V210L501 155Z" fill="#b3d0c5" stroke="#bed0ca"/>
+    <path d="M650 204L798 149V155L650 210Z" fill="#8cb6a8" stroke="#bed0ca"/>
+    <path d="M501 149V100L650 50V96Z" fill="#d8e7e1" stroke="#bed0ca"/>
+    <path d="M650 50L798 100V149L650 96Z" fill="#c8dfd5" stroke="#bed0ca"/>
+    <path d="M530 160l146-53m-113 66 147-54m-111 68 147-54m-110 68 147-54" stroke="#bed0ca" opacity="0.75"/>
+    <path d="M528 103l44-15v26l-44 15Z" fill="#eaf3f0" stroke="#8cb6a8"/>
+    <path d="M550 96v26m-22-6 44-15" fill="none" stroke="#8cb6a8"/>
+    <path d="M559 103l7-2m-14 8 14-5" fill="none" stroke="#6c4fa9" stroke-linecap="round" opacity="0.76"/>
+    <path d="M573 148v25m101-31v31m59-50v25" stroke="#8cb6a8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M571 143l60-21 105 17-62 25Z" fill="#8cb6a8" stroke="#bed0ca"/>
+    <path d="M571 143v5l103 21v-5Z" fill="#c8dfd5" stroke="#bed0ca"/>
+    <path d="M674 164l62-25v5l-62 25Z" fill="#d8e7e1" stroke="#bed0ca"/>
+    <path d="M572 148v25m103-6v21m58-42v19" stroke="#8cb6a8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M616 104l57-18v39l-57 18Z" fill="#182b35" stroke="#8cb6a8"/>
+    <path d="M643 135v10l-11 4 18 3 12-5-12-3v-11" fill="#d8e7e1" stroke="#bed0ca"/>
+    <path class="signal" d="M626 115l9-3-9 9 9 3m5 2 19-6" fill="none" stroke="#78e5a1" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="34"/>
+    <path d="M610 149l18-7 32 6-19 8Z" fill="#b3d0c5" stroke="#c8dfd5"/>
+    <path d="M707 142l12-5-9-2-10 4Z" fill="#b3d0c5" stroke="#bed0ca"/>
+    <path d="M709 138v-25l-13-3" fill="none" stroke="#8cb6a8" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M693 104l12 3-3 9-15-3Z" fill="#6c4fa9" stroke="#bed0ca"/>
+    <path class="spark" d="M739 77v12m-6-6h12" stroke="#6c4fa9" stroke-linecap="round"/>
+    <path class="spark spark-late" d="M773 175v10m-5-5h10" stroke="#14643d" stroke-linecap="round"/>
+    <path class="cursor" d="M664 121l5-2" stroke="#78e5a1" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

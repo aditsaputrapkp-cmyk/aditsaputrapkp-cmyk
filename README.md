@@ -33,6 +33,16 @@
 </p>
 
 <p align="center">
+  <a href="https://asastra-sigma.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/rokost-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/rokost-light.svg">
+      <img src="./assets/rokost-light.svg" width="900" alt="RoKost, portofolio interaktif 3D. Klik untuk menjelajahi kamar.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/aditsaputrapkp-cmyk?tab=repositories">Semua repositori</a>
 </p>
 
@@ -47,10 +57,3 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aditsaputrapkp-cmyk&amp;label=Kunjungan+profil&amp;color=238636&amp;style=flat-square" alt="Kunjungan profil">
 </p>
-
-<details>
-<summary>Pratinjau RoKost</summary>
-
-[![Pratinjau portofolio RoKost](./rokost-banner.gif)](https://asastra-sigma.vercel.app/)
-
-</details>
