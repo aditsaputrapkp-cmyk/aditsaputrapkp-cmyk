@@ -43,7 +43,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aditsaputrapkp-cmyk?tab=repositories">Semua repositori</a>
+  <a href="https://github.com/aditsaputrapkp-cmyk?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repositories-light.svg">
+      <img src="./assets/repositories-light.svg" width="900" alt="Buka semua repositori di GitHub">
+    </picture>
+  </a>
 </p>
 
 <p align="center">

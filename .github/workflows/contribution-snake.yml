@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/contribution-snake.yml
+      - .github/scripts/frame-contributions.mjs
   schedule:
     - cron: '23 0 * * *'
   workflow_dispatch:
@@ -20,6 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
+      - name: Check out the card template
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
       - name: Generate light and dark SVGs
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
@@ -29,6 +35,9 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Frame the contribution charts
+        run: node .github/scripts/frame-contributions.mjs
 
       - name: Publish SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
