@@ -26,32 +26,32 @@ function frameChart(source, theme) {
   const colors = theme.cells.map((color, level) => '--c' + level + ':' + color);
   const plotStyle = [...colors, '--ce:' + theme.cells[0], '--cb:transparent', '--cs:' + theme.snake].join(';');
   const swatches = theme.cells.map((color, level) =>
-    '<rect x="' + (743 + 18 * level) + '" y="209" width="13" height="13" rx="3" fill="' + color + '"/>'
+    '<rect x="' + (733 + 18 * level) + '" y="243" width="13" height="13" rx="3" fill="' + color + '"/>'
   ).join('\n    ');
 
   return [
-    '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="237" viewBox="0 0 900 237" role="img" aria-labelledby="title description">',
+    '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="271" viewBox="0 0 900 271" role="img" aria-labelledby="title description">',
     '  <title id="title">Papan kontribusi GitHub</title>',
     '  <desc id="description">Aktivitas GitHub setahun terakhir dengan animasi ular. Warna hijau yang lebih kuat menandai hari yang lebih aktif.</desc>',
-    '  <rect x="1" y="1" width="898" height="235" rx="12" fill="' + theme.panel + '" stroke="' + theme.line + '"/>',
-    '  <rect x="2" y="12" width="3" height="213" rx="2" fill="' + theme.accent + '"/>',
+    '  <rect x="1" y="1" width="898" height="269" rx="12" fill="' + theme.panel + '" stroke="' + theme.line + '"/>',
+    '  <rect x="2" y="12" width="3" height="247" rx="2" fill="' + theme.accent + '"/>',
     '  <rect x="6" y="2" width="892" height="29" rx="8" fill="' + theme.bar + '"/>',
-    '  <path d="M6 31H898 M26 194H874" stroke="' + theme.line + '"/>',
+    '  <path d="M6 31H898 M26 229H874" stroke="' + theme.line + '"/>',
     '  <circle cx="23" cy="16" r="4.6" fill="#f36b68"/>',
     '  <circle cx="39" cy="16" r="4.6" fill="#e6b94f"/>',
     '  <circle cx="55" cy="16" r="4.6" fill="#55c877"/>',
-    '  <rect x="24" y="72" width="852" height="110" rx="8" fill="' + theme.plot + '"/>',
+    '  <rect x="24" y="70" width="852" height="154" rx="8" fill="' + theme.plot + '"/>',
     '  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">',
     '    <text x="73" y="20" fill="' + theme.muted + '" font-size="12">~/github — aktivitas</text>',
     '    <text x="26" y="58" fill="' + theme.text + '" font-size="19" font-weight="750">Papan kontribusi</text>',
     '    <text x="874" y="58" text-anchor="end" fill="' + theme.muted + '" font-size="13">12 bulan terakhir</text>',
-    '    <circle cx="32" cy="216" r="4.5" fill="' + theme.snake + '"/>',
-    '    <text x="46" y="220" fill="' + theme.muted + '" font-size="13">Ular kontribusi</text>',
-    '    <text x="731" y="220" text-anchor="end" fill="' + theme.muted + '" font-size="13">Sedikit</text>',
+    '    <circle cx="32" cy="250" r="4.5" fill="' + theme.snake + '"/>',
+    '    <text x="46" y="254" fill="' + theme.muted + '" font-size="13">Ular kontribusi</text>',
+    '    <text x="721" y="254" text-anchor="end" fill="' + theme.muted + '" font-size="13">Sedikit</text>',
     '    ' + swatches,
-    '    <text x="874" y="220" text-anchor="end" fill="' + theme.muted + '" font-size="13">Banyak</text>',
+    '    <text x="874" y="254" text-anchor="end" fill="' + theme.muted + '" font-size="13">Banyak</text>',
     '  </g>',
-    '  <svg class="contribution-plot" x="32" y="71" width="836" height="112" viewBox="-4 -4 856 120" overflow="hidden" style="' + plotStyle + '">',
+    '  <svg class="contribution-plot" x="26" y="70" width="848" height="154" viewBox="-16 -24 880 160" overflow="hidden" style="' + plotStyle + '">',
     '    ' + content,
     '    <style>',
     '      .contribution-plot .s { stroke: ' + theme.eye + '; stroke-opacity: 0.22; stroke-width: 1; }',
