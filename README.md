@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
-    <img src="./assets/profile-light.svg" width="900" alt="Saya membuat aplikasi web dan berbagi lewat tutorial pemrograman. Fokus pada pengembangan web, proyek tim, dan machine learning, termasuk artificial neural networks (ANN).">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+    <img src="./assets/about-light.svg" width="900" alt="Saya membuat aplikasi web dan berbagi lewat tutorial pemrograman. Fokus pada pengembangan web, proyek tim, dan machine learning, termasuk artificial neural networks (ANN).">
   </picture>
 </p>
 
