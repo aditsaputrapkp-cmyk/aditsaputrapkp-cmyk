@@ -20,6 +20,9 @@
     <rect x="201" y="188" width="137" height="29" rx="7" fill="#e2eeea" stroke="#bed0ca"/>
     <circle cx="214" cy="202.5" r="3.2" fill="#14643d"/>
     <text x="226" y="207" fill="#142720" font-size="12" font-weight="600" >Proyek tim</text>
+    <rect x="348" y="188" width="119" height="29" rx="7" fill="#e2eeea" stroke="#bed0ca"/>
+    <circle cx="361" cy="202.5" r="3.2" fill="#14643d"/>
+    <text x="373" y="207" fill="#142720" font-size="12" font-weight="600" >ML / DL · ANN</text>
     <circle cx="507" cy="70" r="3.5" fill="#14643d"/>
     <text x="522" y="75" fill="#364e48" font-size="15" font-weight="400" >Pengembangan</text>
     <text x="870" y="78" fill="#14643d" font-size="29" font-weight="800" text-anchor="end">Web</text>
