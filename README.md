@@ -54,9 +54,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/refs/heads/output/contributions-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/refs/heads/output/contributions-light.svg">
-    <img src="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/refs/heads/output/contributions-light.svg" width="900" alt="Papan kontribusi GitHub Adit Saputra selama 12 bulan terakhir dengan animasi ular">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/output/contributions-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/output/contributions-light.svg">
+    <img src="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/output/contributions-light.svg" width="900" alt="Papan kontribusi GitHub Adit Saputra selama 12 bulan terakhir dengan animasi ular">
   </picture>
 </p>
 
