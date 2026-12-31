@@ -1,5 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img" aria-label="Tentang Adit dan fokus pengembangannya">
   <title>Tentang Adit dan fokus pengembangannya</title>
+  <style>
+    .typing-cursor { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .typing-reveal {
+        animation: reveal var(--duration) steps(var(--letters), end) var(--delay) both;
+      }
+      .typing-cursor {
+        animation: advance var(--duration) steps(var(--letters), end) var(--delay),
+                   cursor-visible var(--duration) steps(1, end) var(--delay);
+      }
+    }
+    @keyframes reveal {
+      from { width: 0; }
+      to { width: var(--line-width); }
+    }
+    @keyframes advance {
+      from { transform: translateX(0); }
+      to { transform: translateX(var(--line-width)); }
+    }
+    @keyframes cursor-visible {
+      from { opacity: 1; }
+      to { opacity: 0; }
+    }
+  </style>
+  <defs>
+    <clipPath id="intro-line-1">
+      <rect class="typing-reveal" x="26" y="51" width="314" height="26"
+        style="--line-width:314px; --letters:29; --duration:1.25s; --delay:0.2s"/>
+    </clipPath>
+    <clipPath id="intro-line-2">
+      <rect class="typing-reveal" x="26" y="76" width="378" height="25"
+        style="--line-width:378px; --letters:35; --duration:1.46s; --delay:1.53s"/>
+    </clipPath>
+  </defs>
   <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
     <rect x="1" y="1" width="898" height="230" rx="12" fill="#0d1117" stroke="#293640"/>
     <rect x="2" y="12" width="3" height="208" rx="2" fill="#78e5a1" stroke="none"/>
@@ -9,8 +43,12 @@
     <text x="501" y="28" fill="#88a0ad" font-size="12" font-weight="700" letter-spacing="2">// FOKUS</text>
     <path d="M26 40L451 40" stroke="#293640"/>
     <path d="M501 40L872 40" stroke="#293640"/>
-    <text x="26" y="71" fill="#edf4f7" font-size="18" font-weight="700" >Saya membuat aplikasi web dan</text>
-    <text x="26" y="95" fill="#edf4f7" font-size="18" font-weight="700" >berbagi lewat tutorial pemrograman.</text>
+    <text x="26" y="71" fill="#edf4f7" font-size="18" font-weight="700" textLength="314" lengthAdjust="spacingAndGlyphs" clip-path="url(#intro-line-1)">Saya membuat aplikasi web dan</text>
+    <text x="26" y="95" fill="#edf4f7" font-size="18" font-weight="700" textLength="378" lengthAdjust="spacingAndGlyphs" clip-path="url(#intro-line-2)">berbagi lewat tutorial pemrograman.</text>
+    <rect class="typing-cursor" x="26" y="57" width="2" height="16" rx="1" fill="#78e5a1" aria-hidden="true"
+      style="--line-width:314px; --letters:29; --duration:1.25s; --delay:0.2s"/>
+    <rect class="typing-cursor" x="26" y="81" width="2" height="16" rx="1" fill="#78e5a1" aria-hidden="true"
+      style="--line-width:378px; --letters:35; --duration:1.46s; --delay:1.53s"/>
     <text x="26" y="126" fill="#a9bac6" font-size="15" font-weight="400" >Di sini ada proyek pribadi dan proyek tim,</text>
     <text x="26" y="148" fill="#a9bac6" font-size="15" font-weight="400" >mulai dari sistem layanan masyarakat</text>
     <text x="26" y="170" fill="#a9bac6" font-size="15" font-weight="400" >sampai portofolio interaktif 3D.</text>
