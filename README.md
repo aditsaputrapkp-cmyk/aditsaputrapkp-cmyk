@@ -1,10 +1,52 @@
-![Adit Saputra · Software & Web Developer · Teknik Informatika ITERA](./rokost-banner.gif)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img src="./assets/header-light.svg" width="900" alt="Adit Saputra · Software &amp; Web Developer · Teknik Informatika ITERA">
+  </picture>
+</p>
 
-Saya senang membangun aplikasi web dan berbagi lewat tutorial pemrograman. Di sini saya menampilkan proyek pribadi dan proyek yang saya kerjakan bersama tim.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
+    <img src="./assets/profile-light.svg" width="900" alt="Saya membuat aplikasi web dan berbagi lewat tutorial pemrograman. Di sini ada proyek pribadi dan proyek tim.">
+  </picture>
+</p>
 
-[Situs portofolio](https://asastra-sigma.vercel.app/) · [Semua repositori](https://github.com/aditsaputrapkp-cmyk?tab=repositories)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
+    <img src="./assets/skills-light.svg" width="900" alt="Teknologi dan perangkat: HTML, CSS, JavaScript, TypeScript, Laravel, React, Next.js, Three.js, PHP, Python, C++, Java, MySQL, PostgreSQL, Docker, LaTeX, Word, dan Excel.">
+  </picture>
+</p>
 
----
+<p align="center">
+  <a href="https://asastra-sigma.vercel.app/">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img src="./assets/footer-light.svg" width="900" alt="Kunjungi situs portofolio Adit Saputra">
+  </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aditsaputrapkp-cmyk?tab=repositories">Semua repositori</a> · <a href="#proyek-pilihan">Proyek pilihan</a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/aditsaputrapkp-cmyk/aditsaputrapkp-cmyk/output/github-snake.svg" width="900" alt="Animasi kontribusi GitHub Adit Saputra">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aditsaputrapkp-cmyk&amp;label=Kunjungan+profil&amp;color=238636&amp;style=flat-square" alt="Kunjungan profil">
+</p>
 
 ## Proyek pilihan
 
@@ -15,9 +57,9 @@ Saya senang membangun aplikasi web dan berbagi lewat tutorial pemrograman. Di si
 | [RoKost](https://github.com/aditsaputrapkp-cmyk/Portofolio) | Portofolio interaktif dengan kamar 3D yang bisa diputar dan dijelajahi. [Demo](https://asastra-sigma.vercel.app/) | HTML · CSS · JavaScript · Three.js |
 | [Untukmu](https://github.com/Project-Tim-A-Sosial-Kelompok-8/Untukmu) | Ruang digital bertema galaksi untuk menyimpan pesan pribadi, kenangan, dan doa. [Demo](https://untukmu-sable.vercel.app/) | Next.js · React · TypeScript · React Three Fiber · Vercel |
 
-## Teknologi dan perangkat
+<details>
+<summary>Pratinjau RoKost</summary>
 
-- **Bahasa pemrograman** · C++, Python, Java, JavaScript, PHP
-- **Web** · HTML, CSS, Laravel
-- **Basis data dan lingkungan pengembangan** · PostgreSQL, Docker
-- **Dokumentasi dan pengolahan data** · LaTeX, Microsoft Word, Microsoft Excel
+[![Pratinjau portofolio RoKost](./rokost-banner.gif)](https://asastra-sigma.vercel.app/)
+
+</details>
